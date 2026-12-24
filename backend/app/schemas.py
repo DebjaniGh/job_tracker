@@ -1,3 +1,4 @@
+# this file describes what the API accepts and returns.
 from typing import Literal
 from pydantic import BaseModel, Field 
 
