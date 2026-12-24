@@ -1,6 +1,6 @@
 # this file describes what the API accepts and returns.
 from typing import Literal
-from pydantic import BaseModel, Field 
+from pydantic import BaseModel, Field, ConfigDict
 
 class JobCreate(BaseModel):
     company: str = Field(min_length=1, max_length=100)
@@ -9,6 +9,7 @@ class JobCreate(BaseModel):
     priority: int = Field(default=1, ge=1, le=5)
 
 class JobOut(JobCreate):
+    model_config = ConfigDict(from_attributes=True)
     id: int
 
 
