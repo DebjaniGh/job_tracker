@@ -14,3 +14,4 @@ class Job(Base):
     role: Mapped[str]
     status: Mapped[str] = mapped_column(default="applied")
     priority: Mapped[int] = mapped_column(default=1)
+    notes: Mapped[str|None] = mapped_column(default=None)
