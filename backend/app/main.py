@@ -1,11 +1,13 @@
 # entry point: uvicorn runs this file ("app.main:app").
 from fastapi import FastAPI, Depends
+from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 from app.dependencies import get_db
 from app.routers import jobs
 
 app = FastAPI()
+app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173"], allow_methods=["*"], allow_headers=["*"])
 
 from app.database import engine
 from app.models import Base

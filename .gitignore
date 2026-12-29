@@ -6,3 +6,4 @@ backend/app/practice_day3.py
 backend/app/try_pydantic.py
 __pycache__/
 *.pyc
+frontend/.env
