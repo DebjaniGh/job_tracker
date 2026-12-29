@@ -77,9 +77,9 @@ def update_job(job_id: int, data: JobCreate, db: Session = Depends(get_db)):
 
 
 #PATCH /jobs/{job_id}: replace a field with new value
-@router.patch("/{job_id}", response_model=JobOut)
-def patch_job(job_id: int, data: JobStatusUpdate, db: Session = Depends(get_db)):
-    job =get_job_or_404(job_id, db)
+@router.patch("/{job_id}/status", response_model=JobOut)
+def update_job_status(job_id: int, data: JobStatusUpdate, db: Session = Depends(get_db)):
+    job = get_job_or_404(job_id, db)
     job.status = data.status
     db.commit()
     db.refresh(job)
