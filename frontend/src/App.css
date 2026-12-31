@@ -1,0 +1,26 @@
+.jobs-container {
+  background-color: rgb(243, 242, 242);
+  padding: 20px;
+  margin: auto;
+  max-width: 600px;
+  width: 90%;
+}
+
+ul {
+  list-style: none;
+}
+
+.job-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  border: 0.2px solid gray;
+  border-radius: 4px;
+  padding: 8px;
+}
+
+button {
+  border: none;
+  background-color: rgb(197, 197, 197);
+  padding: 8px;
+}
