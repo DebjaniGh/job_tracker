@@ -16,3 +16,8 @@ export type JobInput = {
   priority?: number;
   notes?: string | null;
 };
+
+export type BoardCol = {
+  id: JobStatus;
+  title: string;
+};

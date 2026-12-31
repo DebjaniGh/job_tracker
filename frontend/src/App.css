@@ -23,4 +23,36 @@ button {
   border: none;
   background-color: rgb(197, 197, 197);
   padding: 8px;
+  cursor: pointer;
+}
+
+.kanban-board {
+  padding: 20px;
+}
+
+.task-inp {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.col-container {
+  display: flex;
+  gap: 16px;
+}
+
+.board-col {
+  flex: 1;
+  min-height: 350px;
+  border-radius: 6px;
+  padding: 8px;
+  background-color: rgb(241, 241, 241);
+}
+
+.task-card {
+  font-size: 15px;
+  padding: 10px;
+  background-color: rgb(202, 202, 202);
+  margin-bottom: 6px;
+  cursor: grab;
 }
